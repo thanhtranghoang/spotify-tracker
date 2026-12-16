@@ -1,35 +1,35 @@
 {
-  "last_run": "11:53 UTC (18:53 ICT, Dec 15)",
+  "last_run": "05:43 UTC (12:43 ICT, Dec 16)",
   "tracks": {
     "B\u1eacN T\u00c2M (feat. LAVM)": {
-      "count": 1622267,
-      "last_changed_at": "2026-12-15T11:53:20.654391",
-      "day_start_count": 1621681,
-      "day_start_date": "2026-12-15"
+      "count": 1622987,
+      "last_changed_at": "2026-12-16T05:43:06.246686",
+      "day_start_count": 1622267,
+      "day_start_date": "2026-12-16"
     },
     "CHUY\u1ec6N \u0110\u00d4I TA (feat. Th\u00e1i L\u00ea Minh Hi\u1ebfu, BEX, LAVM, LEON, LEZII, SWAN & O.D)": {
-      "count": 1396568,
-      "last_changed_at": "2026-12-15T11:53:20.654391",
-      "day_start_count": 1395729,
-      "day_start_date": "2026-12-15"
+      "count": 1397402,
+      "last_changed_at": "2026-12-16T05:43:06.246686",
+      "day_start_count": 1396568,
+      "day_start_date": "2026-12-16"
     },
     "1% (feat. PN)": {
-      "count": 868430,
-      "last_changed_at": "2026-12-15T11:53:20.654391",
-      "day_start_count": 867771,
-      "day_start_date": "2026-12-15"
+      "count": 869190,
+      "last_changed_at": "2026-12-16T05:43:06.246686",
+      "day_start_count": 868430,
+      "day_start_date": "2026-12-16"
     },
     "KH\u00d3C C\u00d9NG EM (feat. LEON, O.D & PN)": {
-      "count": 1200050,
-      "last_changed_at": "2026-12-15T11:53:20.654391",
-      "day_start_count": 1199404,
-      "day_start_date": "2026-12-15"
+      "count": 1200809,
+      "last_changed_at": "2026-12-16T05:43:06.246686",
+      "day_start_count": 1200050,
+      "day_start_date": "2026-12-16"
     },
     "G\u01af\u01a0NG V\u1ee0 L\u00c0M L\u00c0NH (feat. BEX, H\u1ed3 \u0110\u00f4ng Quan, SWAN, DYLAN, LAVM, WONBI, lighT & Th\u00e1i L\u00ea Minh Hi\u1ebfu)": {
-      "count": 781539,
-      "last_changed_at": "2026-12-15T11:53:20.654391",
-      "day_start_count": 780916,
-      "day_start_date": "2026-12-15"
+      "count": 782333,
+      "last_changed_at": "2026-12-16T05:43:06.246686",
+      "day_start_count": 781539,
+      "day_start_date": "2026-12-16"
     }
   }
 }
